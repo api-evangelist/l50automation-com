@@ -1,4 +1,4 @@
-# L50 eBay Market Data
+# L50 Automation
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,123 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-L50 eBay Market Data is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://l50automation.com/
+L50 Automation provides business process automation services for Scottish and UK small businesses, including local SEO, missed‑call lead recovery, and bespoke workflow automation. The company helps automate repetitive admin tasks such as invoice chasing, data entry, and enquiry replies, delivering efficiency and growth for local enterprises.
+
+**Areas:** Company · Automation · SEO · LeadRecovery · Workflow
+
+## L50 Automation on APIs.io
+
+Everything profiled for L50 Automation is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/l50automation-com/](https://apis.io/providers/l50automation-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (14)
+
+- [L50 Automation Companies API](https://apis.io/apis/l50automation-com/l50automation-com-companies-api/) — The Companies API from L50 Automation, for companies.
+- [L50 Automation Compare API](https://apis.io/apis/l50automation-com/l50automation-com-compare-api/) — The Compare API from L50 Automation, for compare.
+- [L50 Automation eBay API](https://apis.io/apis/l50automation-com/l50automation-com-ebay-api/) — The Ebay API from L50 Automation, for ebay.
+- [L50 Automation Epc API](https://apis.io/apis/l50automation-com/l50automation-com-epc-api/) — The Epc API from L50 Automation, for epc.
+- [L50 Automation Jobs API](https://apis.io/apis/l50automation-com/l50automation-com-jobs-api/) — The Jobs API from L50 Automation, for jobs.
+- [L50 Automation Microsoft API](https://apis.io/apis/l50automation-com/l50automation-com-microsoft-api/) — The Microsoft API from L50 Automation, for microsoft.
+- [L50 Automation Mot API](https://apis.io/apis/l50automation-com/l50automation-com-mot-api/) — The Mot API from L50 Automation, for mot.
+- [L50 Automation Poshmark API](https://apis.io/apis/l50automation-com/l50automation-com-poshmark-api/) — The Poshmark API from L50 Automation, for poshmark.
+- [L50 Automation Property API](https://apis.io/apis/l50automation-com/l50automation-com-property-api/) — The Property API from L50 Automation, for property.
+- [L50 Automation Reverb API](https://apis.io/apis/l50automation-com/l50automation-com-reverb-api/) — The Reverb API from L50 Automation, for reverb.
+- [L50 Automation Shopify API](https://apis.io/apis/l50automation-com/l50automation-com-shopify-api/) — The Shopify API from L50 Automation, for shopify.
+- [L50 Automation Tenders API](https://apis.io/apis/l50automation-com/l50automation-com-tenders-api/) — The Tenders API from L50 Automation, for tenders.
+- [L50 Automation Vinted API](https://apis.io/apis/l50automation-com/l50automation-com-vinted-api/) — The Vinted API from L50 Automation, for vinted.
+- [L50 Automation YouTube API](https://apis.io/apis/l50automation-com/l50automation-com-youtube-api/) — The Youtube API from L50 Automation, for youtube.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [L50 Automation Agentic Access](https://apis.io/agentic-access/l50automation-com/l50automation-com-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [L50 Automation API Rules](https://apis.io/rules/l50automation-com/l50automation-com-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [L50 Automation Domain Security](https://apis.io/security/l50automation-com/l50automation-com-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://l50automation.com/)
+
+## API Evangelist rating
+
+**Kin Score 26.1** — emerging · rubric 0.43.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 65.0 |
+| Contract quality | 52.6 |
+| Contract governance | 65.5 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 0.0 |
+
+**Agent readiness 31.2** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | full |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 5.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/l50automation-com/](https://apis.io/providers/l50automation-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for L50 Automation: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/l50automation-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
